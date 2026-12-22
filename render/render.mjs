@@ -492,6 +492,7 @@ const HEAD_FACE = {
   phasedesk: { fontFamily: 'Old', fontStyle: 'italic', fontSize: 64, lineHeight: 1.05 },
   'elivate-seo-audit': { fontFamily: 'Gothic', fontSize: 94, lineHeight: 0.9, textTransform: 'uppercase' },
   'easinvy-retail': { fontFamily: 'Fat', fontSize: 70, lineHeight: 1.0 },
+  mustlist: { fontFamily: 'Fat', fontSize: 70, lineHeight: 1.0 },
   'serp-reader': { fontFamily: 'Gothic', fontSize: 94, lineHeight: 0.9, textTransform: 'uppercase' },
 };
 /* How each screenshot is printed, from `frame` in magazine.ts. */
@@ -501,6 +502,7 @@ const FRAME = {
   phasedesk: 'taped',
   'elivate-seo-audit': 'bleed',
   'easinvy-retail': 'framed',
+  mustlist: 'taped',
   'serp-reader': 'browser',
 };
 

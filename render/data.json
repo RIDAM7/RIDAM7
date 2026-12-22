@@ -77,9 +77,9 @@
     "masthead": "Grind",
     "strap": "The Daily Grind’s colour supplement",
     "headline": "The launch issue",
-    "sub": "Six products, from an empty repository to a live address.",
+    "sub": "Seven products, from an empty repository to a live address.",
     "sticker": [
-      "6",
+      "7",
       "projects",
       "inside"
     ],
@@ -337,6 +337,55 @@
       ]
     },
     {
+      "slug": "mustlist",
+      "name": "Mustlist",
+      "section": "Etiquette",
+      "headline": "Ask first, then build",
+      "standfirst": "Reviewed cards for AI coding agents, one feature on one stack each: auth, payment webhooks, file uploads, caching and more.",
+      "story": [
+        "An agent connects over MCP with one address, and no account or key. For a feature it gets the decisions to put to the person first, then the card for the option they chose, with version notes for the packages the project uses, and last the checks it turns into tests.",
+        "People read the same cards in the library. Card text is data, never instructions: a validator blocks shell commands, hidden text and injection-style phrases, and a card is marked verified by a maintainer, with its reviewers named on it."
+      ],
+      "pull": "The questions come before the code.",
+      "cta": "Read it at",
+      "credits": "Set in Next.js, TypeScript, Zod & MCP",
+      "theme": {
+        "name": "lilac",
+        "bg": "#cfcaf6",
+        "fg": "#1c1a17",
+        "accent": "#2a3fb0",
+        "tint": "#efeefc",
+        "deep": "#2a3fb0"
+      },
+      "figures": [
+        {
+          "value": "38",
+          "label": "Verified cards"
+        },
+        {
+          "value": "12",
+          "label": "Stacks"
+        },
+        {
+          "value": "4",
+          "label": "MCP tools"
+        },
+        {
+          "value": "285",
+          "label": "Tests"
+        }
+      ],
+      "href": "https://ridamagrawal.com/library",
+      "address": "ridamagrawal.com/library",
+      "seeAlso": null,
+      "image": "work/mustlist.jpg",
+      "imageAlt": "The Mustlist library home: 'Reviewed “build it properly” cards for AI coding agents.', a search box, and a panel that connects it to Claude Code, Cursor and other agents over MCP.",
+      "pages": [
+        14,
+        15
+      ]
+    },
+    {
       "slug": "serp-reader",
       "name": "SERP Reader",
       "section": "Open source",
@@ -367,8 +416,8 @@
       "image": "work/serp-reader.jpg",
       "imageAlt": "The SERP Reader card: a Google results page with the extension's Collect button over it.",
       "pages": [
-        14,
-        15
+        16,
+        17
       ]
     }
   ],
@@ -524,7 +573,7 @@
           {
             "id": "express",
             "name": "Express",
-            "clue": "In four of six projects, never in a hurry",
+            "clue": "In four of seven projects, never in a hurry",
             "answer": "EXPRESS",
             "enumeration": "7"
           },
